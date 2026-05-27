@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudySync Concierge</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #1f2933;
+      background: #f7faf8;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1f7a5c, #2f9e75);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.9rem;
+      margin-bottom: 15px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 780px;
+      margin: 0 auto 30px;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: white;
+      color: #1f7a5c;
+      padding: 14px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.2s ease;
+      margin: 6px;
+    }
+
+    .cta-button:hover {
+      background: #e8f5ef;
+      transform: translateY(-2px);
+    }
+
+    .secondary-button {
+      background: #1f2933;
+      color: white;
+    }
+
+    section {
+      padding: 55px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 25px;
+      color: #1f7a5c;
+    }
+
+    .intro-text {
+      max-width: 850px;
+      margin: 0 auto;
+      text-align: center;
+      font-size: 1.05rem;
+    }
+
+    .highlight-box {
+      background: white;
+      margin-top: 28px;
+      padding: 28px;
+      border-radius: 18px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+      border-top: 6px solid #2f9e75;
+    }
+
+    .highlight-box ul {
+      margin-left: 22px;
+      margin-top: 10px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    }
+
+    .card h3 {
+      color: #1f7a5c;
+      margin-bottom: 10px;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .step {
+      background: #ffffff;
+      padding: 25px;
+      border-left: 6px solid #2f9e75;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
+
+    .step strong {
+      color: #1f7a5c;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .audience-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+      margin-top: 25px;
+    }
+
+    .audience-item {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
+
+    .audience-item strong {
+      color: #1f7a5c;
+    }
+
+    .final-cta {
+      background: #e8f5ef;
+      text-align: center;
+      border-radius: 20px;
+      padding: 45px 25px;
+    }
+
+    .final-cta p {
+      max-width: 720px;
+      margin: 0 auto 25px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #1f2933;
+      color: white;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.1rem;
+      }
+
+      header p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>StudySync Concierge</h1>
+    <p>A personalized academic support service that helps college students manage stress, organize their schedules, find productive study spaces, and stay accountable during busy semesters.</p>
+    <a class="cta-button" href="https://docs.google.com/forms/d/e/1FAIpQLSdJgZQR3I02ws2I6Ml8LDnDIbY3cP5XOLioHoiaAB8LuWXSCg/viewform?usp=header" target="_blank">Request Study Support</a>
+    <a class="cta-button secondary-button" href="https://docs.google.com/forms/d/e/1FAIpQLSdJgZQR3I02ws2I6Ml8LDnDIbY3cP5XOLioHoiaAB8LuWXSCg/viewform?usp=header" target="_blank">Give Feedback</a>
+  </header>
+
+  <section>
+    <h2>What We Do</h2>
+    <p class="intro-text">
+      StudySync Concierge is a service designed for college students who feel overwhelmed by school, work, deadlines, extracurriculars, and personal stress. Instead of forcing students to manage everything alone, StudySync provides flexible planning, accountability, study space guidance, and wellness-focused support.
+    </p>
+    <div class="highlight-box">
+      <h3>Why StudySync Concierge Exists</h3>
+      <p>
+        Many students know what they need to do, but struggle to organize tasks, stay motivated, and maintain balance when academic pressure increases. StudySync Concierge gives students a simple support system that helps turn scattered responsibilities into a clear and manageable plan.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Who This Service Helps</h2>
+    <div class="audience-list">
+      <div class="audience-item"><strong>Busy students</strong><br />Students balancing classes, jobs, athletics, internships, or student organizations.</div>
+      <div class="audience-item"><strong>Overwhelmed students</strong><br />Students who feel stressed during midterms, finals, major projects, or heavy assignment weeks.</div>
+      <div class="audience-item"><strong>Students needing structure</strong><br />Students who want help creating realistic schedules and staying accountable.</div>
+      <div class="audience-item"><strong>Students seeking better study habits</strong><br />Students who want guidance on where, when, and how to study more effectively.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Service Features</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Personalized Study Schedules</h3>
+        <p>Students receive realistic study plans based on upcoming assignments, exams, class schedules, and weekly responsibilities.</p>
+      </div>
+      <div class="card">
+        <h3>Accountability Check-Ins</h3>
+        <p>Regular check-ins help students stay on track, follow through on goals, and avoid falling behind during stressful weeks.</p>
+      </div>
+      <div class="card">
+        <h3>Stress Management Support</h3>
+        <p>The service helps students balance productivity with healthier routines, intentional breaks, and wellness strategies.</p>
+      </div>
+      <div class="card">
+        <h3>Study Space Recommendations</h3>
+        <p>Students can receive suggestions for quiet, productive, and comfortable places to study based on their preferences.</p>
+      </div>
+      <div class="card">
+        <h3>Productivity Coaching</h3>
+        <p>Students get support with prioritizing tasks, reducing procrastination, and building routines that are easier to maintain.</p>
+      </div>
+      <div class="card">
+        <h3>Motivational Reminders</h3>
+        <p>Simple reminders help students stay encouraged, focused, and consistent without feeling overloaded.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div class="step">
+        <strong>Step 1: Share Your Needs</strong>
+        Complete the short form and explain your biggest academic challenges, stress points, and preferred support style.
+      </div>
+      <div class="step">
+        <strong>Step 2: Build a Plan</strong>
+        StudySync helps create a schedule and support plan that fits your workload, deadlines, and personal routine.
+      </div>
+      <div class="step">
+        <strong>Step 3: Stay Accountable</strong>
+        Receive reminders, check-ins, and support to help you stay focused, organized, and less overwhelmed.
+      </div>
+      <div class="step">
+        <strong>Step 4: Adjust as Needed</strong>
+        Your plan can be updated as assignments, exams, stress levels, and weekly priorities change.
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What Makes StudySync Different?</h2>
+    <div class="highlight-box">
+      <p>
+        StudySync Concierge is not just a planner or a general productivity tip page. It is a service-based support system that combines academic organization with accountability and stress awareness. The goal is to make students feel more in control without adding another overwhelming system to manage.
+      </p>
+      <ul>
+        <li>Personalized support instead of one-size-fits-all advice</li>
+        <li>Flexible communication options such as text, email, Zoom, mobile app, or group chat</li>
+        <li>Focus on both academic productivity and personal wellness</li>
+        <li>Built around feedback from actual college students</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="final-cta">
+      <h2>Ready to Test StudySync Concierge?</h2>
+      <p>
+        We are currently collecting feedback from potential users. Click below to share your thoughts, request support, or participate in future testing. Your response will help improve the service before a wider launch.
+      </p>
+      <a class="cta-button" href="https://docs.google.com/forms/d/e/1FAIpQLSdJgZQR3I02ws2I6Ml8LDnDIbY3cP5XOLioHoiaAB8LuWXSCg/viewform?usp=header" target="_blank">Complete the Feedback Form</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>StudySync Concierge | ENT 3607 Service Website Prototype</p>
+  </footer>
+</body>
+</html>
